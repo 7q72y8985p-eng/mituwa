@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ミツワ合同会社</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      line-height: 1.7;
+      color: #222;
+      background: #fff;
+    }
+    section {
+      padding: 24px 16px;
+    }
+    h1, h2 {
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 24px;
+    }
+    h2 {
+      font-size: 18px;
+      border-bottom: 2px solid #000;
+      display: inline-block;
+      padding-bottom: 4px;
+    }
+    .top {
+      text-align: center;
+      background: #f5f5f5;
+    }
+    .top p {
+      margin-top: 12px;
+    }
+    ul {
+      padding-left: 18px;
+    }
+    .contact {
+      background: #f5f5f5;
+    }
+  </style>
+</head>
+<body>
+
+<section class="top">
+  <h1>ミツワ合同会社</h1>
+  <p>建築・塗装・土木・解体<br>何でもお任せください</p>
+  <p>誠実・丁寧な仕事をお約束します。</p>
+</section>
+
+<section>
+  <h2>事業内容</h2>
+  <ul>
+    <li>建築工事</li>
+    <li>塗装工事</li>
+    <li>土木工事</li>
+    <li>解体工事</li>
+  </ul>
+  <p>その他の工事もご相談ください。</p>
+</section>
+
+<section>
+  <h2>強み</h2>
+  <p>
+    ・幅広い工事に対応<br>
+    ・迅速で柔軟な対応<br>
+    ・丁寧な施工
+  </p>
+</section>
+
+<section>
+  <h2>会社概要</h2>
+  <p>
+    会社名：ミツワ合同会社<br>
+    事業内容：建築・塗装・土木・解体工事<br>
+    対応エリア：要相談
+  </p>
+</section>
+
+<section class="contact">
+  <h2>お問い合わせ</h2>
+  <p>
+    電話：000-0000-0000<br>
+    メール：example@example.com
+  </p>
+</section>
+
+</body>
+</html>
